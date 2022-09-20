@@ -64,3 +64,17 @@ This function returns a single media item.
 ### Return Value(s)
 
 This function returns an array of users.
+
+## Get User
+
+### Function
+
+`getUser($userID)`
+
+### Input(s)
+
+**$userID**: The ID of a user.
+
+### Return Value(s)
+
+This function returns a single user.
