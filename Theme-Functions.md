@@ -1,6 +1,6 @@
-# Get Pages
+## Get Pages
 
-## `getPages($collection, $numEntries, $sort = ["created" => "desc"])`
+`getPages($collection, $numEntries, $sort = ["created" => "desc"])`
 
 **$collection**: The ID of a collection as defined in the theme config.
 
@@ -19,9 +19,9 @@ Sort can be one or multiple fields: `["created" => "asc", "title" => "desc"]`
 
 This function returns an array of pages.
 
-# Get Menu Items
+## Get Menu Items
 
-## `getMenuItems($menuID)`
+`getMenuItems($menuID)`
 
 **$menuID**: The ID of a menu as defined in the theme config.
 
@@ -29,9 +29,9 @@ This function returns an array of pages.
 
 This function returns an array of menu items.
 
-# Get Media
+## Get Media
 
-## `getMedia($mediaID)`
+`getMedia($mediaID)`
 
 **$mediaID**: The ID of a media item.
 
@@ -39,9 +39,9 @@ This function returns an array of menu items.
 
 This function returns a single media item.
 
-# Get Users
+## Get Users
 
-## `getUsers($numEntries)`
+`getUsers($numEntries)`
 
 **$numEntries**: The number of returned items. If this is set to `0` then all items will be returned.
 
